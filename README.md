@@ -32,6 +32,8 @@ Lightweight, **SDK-free** PlayStation 4 temperature monitor payload. Designed to
 3. Run **`ps4_temp_monitor.bin`** a second time whenever you want to stop the monitor.
 4. *(Optional)* Copy **`ps4_temp_monitor.ini`** to your USB root (/mnt/usb0/) or internal storage (/data/ or /data/ps4_temp_monitor/).
 
+<img width="1080" height="1080" alt="collage" src="https://github.com/user-attachments/assets/b2cecfd2-2b6d-47cc-b4e2-99f7007bf16c" />
+
 ---
 
 ## Intervals (ps4_temp_monitor.ini)
