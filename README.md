@@ -29,7 +29,7 @@ Lightweight, **SDK-free** PlayStation 4 temperature monitor payload. Designed to
    * **Via Network (PC / Mobile):** Enable **BinLoader Server** in GoldHEN settings and send the .bin to your PS4 IP (port 9090) using NetCat GUI, PS4 Payload Sender, or Payload Guest.
    * **Via USB / Internal Storage (FTP):** Copy `ps4_temp_monitor.bin` to the root of a USB drive or via FTP to /data/payloads/ (create folder *payloads* if it doesn´t exist), then launch it directly from **GoldHEN -> Payloads** (or **Payload Guest**).
    * **Via PS4 Web Browser:** Load it through a local host or web exploit page that supports custom .bin payload injection.
-3. Run `ps4_temp_monitor.bin` a second time whenever you want to stop the monitor.
+3. Run **`ps4_temp_monitor.bin`** a second time whenever you want to stop the monitor.
 4. *(Optional)* Copy **`ps4_temp_monitor.ini`** to your USB root (/mnt/usb0/) or internal storage (/data/ or /data/ps4_temp_monitor/).
 
 ---
@@ -55,7 +55,7 @@ make
 
 Treat me to at least one piece of candy. 🍬
 
-* **International (Ko-fi / PayPal):** [https://ko-fi.com(https://ko-fi.com/koalatrade)](https://ko-fi.com/koalatrade)
+* **International (Ko-fi / PayPal):** https://ko-fi.com/koalatrade
 * **Argentina (Mercado Pago):** Alias `sanduay.f`
 
 ---
