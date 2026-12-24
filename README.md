@@ -34,7 +34,7 @@ Lightweight, **SDK-free** PlayStation 4 temperature monitor payload. Designed to
 
 ---
 
-## Intervals (`ps4_temp_monitor.ini`)
+## Intervals (ps4_temp_monitor.ini)
 
 If no `.ini` file is found, the payload defaults to **30 seconds**. To customize it, open ps4_temp_monitor.ini with any text editor, **change only the number after `interval=`** (minimum 15, or 0 for Silent Mode), and place it via USB (/mnt/usb0/ or /mnt/usb1/) or internal drive (/data/ or /data/ps4_temp_monitor/).
 
