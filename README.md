@@ -59,7 +59,7 @@ make
 
 Treat me to at least one piece of candy. 🍬
 
-* **International (Ko-fi / PayPal):** [https://ko-fi.com](https://ko-fi.com)
+* **International (Ko-fi / PayPal):** [https://ko-fi.com](https://ko-fi.com)](https://ko-fi.com/koalatrade)
 * **Argentina (Mercado Pago):** Alias `sanduay.f`
 
 ---
