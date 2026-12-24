@@ -31,6 +31,9 @@ Payload ligero y **sin dependencias de SDK (SDK-free)** para monitorear la tempe
    * **Por Navegador Web de PS4:** Cárgalo desde un host local o página de exploit que permita inyectar payloads .bin personalizados.
 3. Vuelve a ejecutar **`ps4_temp_monitor.bin`** una segunda vez cuando quieras detener el monitor.
 4. *(Opcional)* Copia **`ps4_temp_monitor.ini`** en la raíz de tu USB (/mnt/usb0/) o en el almacenamiento interno (/data/ o /data/ps4_temp_monitor/).
+
+<img width="1080" height="1080" alt="collage" src="https://github.com/user-attachments/assets/b2cecfd2-2b6d-47cc-b4e2-99f7007bf16c" />
+
 ---
 
 ## Intervalos (ps4_temp_monitor.ini)
@@ -48,7 +51,6 @@ git clone https://github.com/KoalaTrade/ps4_temp_monitor.git
 cd ps4_temp_monitor
 make
 ```
-
 ---
 
 ## Apoyar el proyecto
