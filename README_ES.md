@@ -33,7 +33,7 @@ Payload ligero y **sin dependencias de SDK (SDK-free)** para monitorear la tempe
 4. *(Opcional)* Copia **`ps4_temp_monitor.ini`** en la raíz de tu USB (/mnt/usb0/) o en el almacenamiento interno (/data/ o /data/ps4_temp_monitor/).
 ---
 
-## Intervalos (`ps4_temp_monitor.ini`)
+## Intervalos (ps4_temp_monitor.ini)
 
 Si no se encuentra ningún archivo `.ini`, el payload usa **30 segundos** por defecto. Para personalizarlo, abre `ps4_temp_monitor.ini` con cualquier editor de texto, **cambia únicamente el número después de `interval=`** (mínimo 15, o 0 para Modo Silencioso) y colócalo por USB (/mnt/usb0/ o /mnt/usb1/) o en el disco interno (/data/ o /data/ps4_temp_monitor/).
 
