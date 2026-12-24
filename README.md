@@ -15,7 +15,7 @@ Lightweight, **SDK-free** PlayStation 4 temperature monitor payload. Designed to
   * **Normal:** `70 – 75 °C`
   * **Warm:** `76 – 81 °C`
   * **Critical:** `≥ 82 °C`
-* **Automatic Game Detection & Session Summary:** Notifies you when a game starts, displays a full summary (**Max °C**, **Avg °C**, and **Session duration**) upon exiting to the menu, and includes a one-time reminder when you reach 20 minutes of playtime.
+* **Automatic Game Detection & Session Summary:** Notifies you when a game starts, displays a full summary (**Max °C**, **Avg °C**, and **Session duration**) when closing a game, and includes a one-time reminder when you reach 20 minutes of playtime.
 * **Customizable `.ini` Intervals & Silent Mode:** Change the default 30-second interval, or set interval=0 to track sessions silently and only receive alerts when starting/closing a game.
 * **ON / OFF Toggle:** Run the payload once to start monitoring; send it a second time to cleanly stop it.
 * **Zero Graphic Hooks:** Friendly with GNM Scale and similar overlays.
