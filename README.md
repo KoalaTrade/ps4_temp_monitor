@@ -10,14 +10,15 @@ Lightweight, **SDK-free** PlayStation 4 temperature monitor payload. Designed to
 
 ## Features
 
-* **Real-Time Temperature & Thermal Status:** Reads the APU sensor and classifies temperatures automatically (every **30 seconds** by default):
+* **Real-Time Temperature & Thermal Status:** Reads the APU sensor:
   * **Optimal:** `< 70 °C`
   * **Normal:** `70 – 75 °C`
-  * **Warm:** `76 – 81 °C`
-  * **Critical:** `≥ 82 °C`
-* **Automatic Game Detection & Session Summary:** Notifies you when a game starts, displays a full summary (**Max °C**, **Avg °C**, and **Session duration**) when closing a game, and includes a one-time reminder when you reach 20 minutes of playtime.
-* **Customizable `.ini` Intervals & Silent Mode:** Change the default 30-second interval, or set interval=0 to track sessions silently and only receive alerts when starting/closing a game.
-* **ON / OFF Toggle:** Run the payload once to start monitoring; send it a second time to cleanly stop it.
+  * **Warm:** `76 – 85 °C`
+  * **Critical:** `> 85 °C`
+* **Live Web Dashboard & Offline Mode:** Shows a local URL (`http://<PS4_IP>:8080`) to open in any browser for live monitoring and game history (without periodic screen alerts), or automatically switches to 30s on-screen alerts if offline.
+* **Game Detection & Session Summary:** Notifies when a game starts, shows **Max °C**, **Avg °C**, and **Session duration** when closing it, plus a one-time 20-minute reminder.
+* **Customizable `.ini` Intervals & Silent Mode:** Uses `interval=auto` by default, or set `interval=0` / any number (`>= 15`) to control screen alerts.
+* **ON / OFF Toggle:** Run the payload once to start and run it again to stop.
 * **Zero Graphic Hooks:** Friendly with GNM Scale and similar overlays.
 
 ---
@@ -32,13 +33,13 @@ Lightweight, **SDK-free** PlayStation 4 temperature monitor payload. Designed to
 3. Run **`ps4_temp_monitor.bin`** a second time whenever you want to stop the monitor.
 4. *(Optional)* Copy **`ps4_temp_monitor.ini`** to your USB root (/mnt/usb0/) or internal storage (/data/ or /data/ps4_temp_monitor/).
 
-<img width="1080" height="1080" alt="collage" src="https://github.com/user-attachments/assets/b2cecfd2-2b6d-47cc-b4e2-99f7007bf16c" />
+<img width="1080" height="1080" alt="collage" src="https://github.com/user-attachments/assets/3a2c6133-3c5b-47e1-96d8-5184799ed7af" />
 
 ---
 
 ## Intervals (ps4_temp_monitor.ini)
 
-If no `.ini` file is found, the payload defaults to **30 seconds**. To customize it, open ps4_temp_monitor.ini with any text editor, **change only the number after `interval=`** (minimum 15, or 0 for Silent Mode), and place it via USB (/mnt/usb0/ or /mnt/usb1/) or internal drive (/data/ or /data/ps4_temp_monitor/).
+If no `.ini` file is found, the payload defaults to **interval=auto**. To customize it, open ps4_temp_monitor.ini with any text editor, **change only the value after `interval=`** (minimum 15, or 0 for Silent Mode), and place it via USB (/mnt/usb0/ or /mnt/usb1/) or internal drive (/data/ or /data/ps4_temp_monitor/).
 
 
 ## Building from Source
