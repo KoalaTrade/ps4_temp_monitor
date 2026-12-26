@@ -2,7 +2,7 @@
 
 [Leer en Español](README_ES.md)
 
-Lightweight, **SDK-free** PlayStation 4 temperature monitor payload. Designed to run cleanly in the background without hooking into graphics libraries, making it **100% compatible alongside GNM Scale**, resolution patches, and other payloads.
+Lightweight, **SDK-free** PlayStation 4 temperature monitor payload featuring a **Live Web Dashboard** and **per-game session tracking**. Monitor your APU temperature from any phone or PC browser without cluttering your TV screen or use automatic on-screen alerts when offline. Uses zero graphic hooks, making it compatible with any overlay or resolution patch.
 
 * **Supported Firmwares:** 5.05 – 14.04+ *(tested on firmware 13.52)*
 
@@ -19,7 +19,7 @@ Lightweight, **SDK-free** PlayStation 4 temperature monitor payload. Designed to
 * **Game Detection & Session Summary:** Notifies when a game starts, shows **Max °C**, **Avg °C**, and **Session duration** when closing it, plus a one-time 20-minute reminder.
 * **Customizable `.ini` Intervals & Silent Mode:** Uses `interval=auto` by default, or set `interval=0` / any number (`>= 15`) to control screen alerts.
 * **ON / OFF Toggle:** Run the payload once to start and run it again to stop.
-* **Zero Graphic Hooks:** Friendly with GNM Scale and similar overlays.
+* **Zero Graphic Hooks:** Runs cleanly in the background without interfering with overlays or resolution patches.
 
 ---
 
