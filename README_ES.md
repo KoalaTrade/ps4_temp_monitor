@@ -2,9 +2,9 @@
 
 [Read in English](README.md)
 
-Payload ligero y **sin dependencias de SDK (SDK-free)** para monitorear la temperatura de ps4. Diseñado para ejecutarse en segundo plano sin depender de librerías gráficas, lo que lo hace **100% compatible junto con GNM Scale**, parches y otros payloads.
+Payload ligero y **SDK-free** para monitorear la temperatura de la PlayStation 4 con **Web en Vivo** e **historial de sesiones por juego**. Controla la temperatura de tu APU desde cualquier celular o PC sin ensuciar la pantalla de tu TV, o usa las alertas automáticas en pantalla cuando estés sin internet. No utiliza hooks gráficos, por lo que convive sin problemas con cualquier overlay o parche de resolución.
 
-* **Firmwares compatibles:** 5.05 – 14.04+ *(probado en 13.52)*
+* **Firmwares soportados:** 5.05 – 14.04+ *(probado en firmware 13.52)*
 
 ---
 
@@ -13,8 +13,8 @@ Payload ligero y **sin dependencias de SDK (SDK-free)** para monitorear la tempe
 * **Temperatura en tiempo real y etiqueta de estado:** Lee el sensor de la APU y clasifica la temperatura automáticamente (cada **30 segundos** de forma predeterminada):
   * **Optimal:** `< 70 °C`
   * **Normal:** `70 – 75 °C`
-  * **Warm:** `76 – 81 °C`
-  * **Critical:** `≥ 82 °C`
+  * **Warm:** `76 – 85 °C`
+  * **Critical:** `> 85 °C`
 * **Detección automática de juegos y resumen de sesión:** Avisa al iniciar un juego, muestra un resumen (**Max °C**, **Avg °C** y **duración de la sesión**) al salir al menú principal, e incluye un único aviso recordatorio al cumplir los primeros 20 minutos de juego.
 * **Encendido / Apagado (ON/OFF):** Envía el payload una vez para iniciar el monitoreo y envíalo una segunda vez para detenerlo limpiamente.
 * **Intervalos `.ini` personalizables y Modo Silencioso:** Cambia el intervalo predeterminado de 30 segundos, o pon `interval=0` para registrar sesiones en silencio y recibir avisos solo al abrir/cerrar un juego.
