@@ -19,7 +19,7 @@ Payload ligero y **SDK-free** para monitorear la temperatura de la PlayStation 4
 * **Detección de juegos y resumen de sesión:** Avisa al iniciar un juego, muestra **Max °C**, **Avg °C** y **duración** al salir, e incluye un único aviso de sesión a los 20 minutos.
 * **Intervalos `.ini` personalizables:** Usa `interval=auto` por defecto, o define `interval=0` / cualquier número (mínimo `15`) para ajustar las alertas.
 * **Encendido / Apagado:** Envía el payload una vez para iniciar y otra vez para detenerlo.
-* **Sin hooks gráficos:** 100% compatible con GNM Scale y parches de resolución.
+* **Sin hooks gráficos:** Se ejecuta limpiamente en segundo plano sin interferir con overlays ni parches de resolución.
 
 ---
 
