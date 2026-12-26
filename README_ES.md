@@ -33,7 +33,7 @@ Payload ligero y **SDK-free** para monitorear la temperatura de la PlayStation 4
 3. Vuelve a ejecutar **`ps4_temp_monitor.bin`** una segunda vez cuando quieras detener el monitor.
 4. *(Opcional)* Copia **`ps4_temp_monitor.ini`** en la raíz de tu USB (/mnt/usb0/) o en el almacenamiento interno (/data/ o /data/ps4_temp_monitor/).
 
-<img width="1080" height="1080" alt="collage" src="https://github.com/user-attachments/assets/3a2c6133-3c5b-47e1-96d8-5184799ed7af" />
+<img width="1024" height="1024" alt="collage" src="https://github.com/user-attachments/assets/4189a8da-2f20-4c8c-af37-7d95270a91ed" />
 
 ---
 
