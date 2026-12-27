@@ -2,7 +2,7 @@
 
 [Leer en Español](README_ES.md)
 
-Lightweight, **SDK-free** PlayStation 4 temperature monitor payload featuring a **Live Web Dashboard** and **per-game session tracking**. Monitor your APU temperature from any phone or PC browser without cluttering your TV screen or use automatic on-screen alerts when offline. Uses zero graphic hooks, making it compatible with any overlay or resolution patch.
+Lightweight, **SDK-free** PlayStation 4 temperature monitor payload featuring a **Live Web Dashboard** and **per-game session tracking**. Monitor your APU temperature from any phone or PC browser without cluttering your TV screen or use automatic on-screen alerts when offline. It uses zero graphic hooks, making it compatible with any overlay or resolution patch.
 
 * **Supported Firmwares:** 5.05 – 14.04+ *(tested on firmware 13.52)*
 
